@@ -28,5 +28,9 @@ sudo apt-get -y install cuda
 # OSX
 
 That won't work... No support for CUDA in recent versions of OSX.
+But, DEXP will still work but be *very* slow whenever the command or function called is processing intensive.
+For simple things like copying and cropping datasets, that won't be a problem.
 
 # Windows
+
+*TODO*
