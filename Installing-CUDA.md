@@ -3,15 +3,15 @@
 First you want to remove of any remnants of previous driver or CUDA installations:
 
 ```
-sudo apt-get --purge remove "*cublas*" "cuda*" "nsight*"
-sudo apt-get --purge remove "*cublas*" "*cufft*" "*curand*" 
-sudo apt-get --purge remove "*cusolver*" "*cusparse*" "*npp*" "*nvjpeg*"  
-sudo apt-get --purge remove "nvidia*"
+sudo apt-get --purge -y remove "*cublas*" "cuda*" "nsight*"
+sudo apt-get --purge -y remove "*cublas*" "*cufft*" "*curand*" 
+sudo apt-get --purge -y remove "*cusolver*" "*cusparse*" "*npp*" "*nvjpeg*"  
+sudo apt-get --purge -y remove "nvidia*"
 
-sudo apt-get autoremove
-sudo apt-get autoclean
+sudo apt-get -y autoremove
+sudo apt-get -y autoclean
 sudo rm -rf /usr/local/cuda*
-sudo apt-get update 
+sudo apt-get -y update 
 ```
 
 Next you can follow the instructions [here]()
