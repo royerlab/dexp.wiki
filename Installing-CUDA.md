@@ -25,6 +25,12 @@ sudo apt-get update
 sudo apt-get -y install cuda
 ```
 
+If you are unsure about your Ubuntu version, check it with:
+
+```
+lsb_release -a
+```
+
 # OSX
 
 That won't work... No support for CUDA in recent versions of OSX.
